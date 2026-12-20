@@ -158,7 +158,7 @@ for dirname, _ in subdirs_with_dates:
 ]]]-->
 ## 4 research projects
 
-### [claude-code-research](https://github.com/nobodyme/auto-research/tree/main/claude-code-research) (2026-01-14)
+### [claude-code-research](https://github.com/thatnaveenguy/auto-research/tree/main/claude-code-research) (2026-01-14)
 
 Leveraging LangChain and LangGraph, this project investigates Claude Code’s dynamic agent architecture, which enables modular, extensible AI assistants using a dual-layer approach: “skills” as reusable, metadata-driven instruction sets, and “subagents” as isolated agent processes for parallel task execution. The implementation demonstrates progressive skill loading (minimizing token usage), strict tool restrictions for security, and orchestrated parallel subagent workflows for complex tasks—all discoverable via filesystem. By integrating these features, developers can build AI agents with specialized knowledge injection, context isolation, and efficient routing, as detailed in the [Claude Code Skills documentation](https://code.claude.com/docs/en/skills) and exemplified through [official skill examples](https://github.com/anthropics/skills).
 
@@ -168,7 +168,7 @@ Leveraging LangChain and LangGraph, this project investigates Claude Code’s dy
 - Progressive loading of skills conserves tokens and resources, supporting efficient scalability.
 - The orchestrator pattern centralizes state management and result aggregation for dynamic agent workflows.
 
-### [langgraph-aws-mcp](https://github.com/nobodyme/auto-research/tree/main/langgraph-aws-mcp) (2026-01-07)
+### [langgraph-aws-mcp](https://github.com/thatnaveenguy/auto-research/tree/main/langgraph-aws-mcp) (2026-01-07)
 
 Leveraging LangGraph and the official AWS Model Context Protocol (MCP) servers, this agent automates the diagnosis and troubleshooting of AWS application issues by integrating with CloudWatch, ECS, and DynamoDB. It parses issue descriptions, investigates logs and resource states, and uses Claude Sonnet 4.5 to synthesize root cause analysis and actionable remediation steps. The entire workflow operates in read-only mode for safety and transparency, requiring no changes to AWS resources. Installation is user-friendly and includes robust tests for MCP client interaction, service integration, and end-to-end diagnostics. For more details on the underlying components, see [LangGraph](https://github.com/langchain-ai/langgraph) and [AWS MCP Servers](https://github.com/awslabs/mcp).
 
@@ -177,7 +177,7 @@ Leveraging LangGraph and the official AWS Model Context Protocol (MCP) servers, 
 - Read-only architecture supports safe operation even in production AWS environments.
 - Comprehensive automated tests ensure stability across log analysis, compute, and database layers.
 
-### [comparison-of-object-detection-models](https://github.com/nobodyme/auto-research/tree/main/comparison-of-object-detection-models) (2026-01-05)
+### [comparison-of-object-detection-models](https://github.com/thatnaveenguy/auto-research/tree/main/comparison-of-object-detection-models) (2026-01-05)
 
 Delivering a thorough head-to-head analysis of modern object detection models, this project benchmarks YOLOv8, YOLOv10, YOLOv11, RT-DETR, and RF-DETR across both COCO and RF100-VL datasets, targeting low-latency, near real-time deployment. Performance metrics such as mean Average Precision (mAP), frames per second (FPS), and inference latency are compared graphically, helping pinpoint optimal models for balanced speed and accuracy. Notably, transformer-based RF-DETR models lead in COCO mAP, while YOLOv10 sets a new standard in low and stable latency. All evaluated models support fine-tuning for custom domains, with results and code accessible for reproducible experimentation.
 
@@ -187,7 +187,7 @@ Key findings:
 - YOLOv8 combines proven stability and documentation, while RT-DETR excels in complex scene understanding.
 - All models support batch detection, automated annotation, and robust visualization for efficient workflow integration.
 
-### [exploring-cookies](https://github.com/nobodyme/auto-research/tree/main/exploring-cookies) (2026-01-05)
+### [exploring-cookies](https://github.com/thatnaveenguy/auto-research/tree/main/exploring-cookies) (2026-01-05)
 
 Modern HTTP cookies are an HTTP state mechanism (via `Set-Cookie`/`Cookie`) whose real power comes from scoping and security attributes—`Domain`, `Path`, `Expires/Max-Age`, plus `Secure`, `HttpOnly`, and `SameSite`—and from stricter naming rules like `__Host-` and `__Secure-` that reduce common attacks. Beyond session management and personalization, cookies historically enabled cross-site tracking through third-party embeds and tactics like cookie syncing, link decoration, CNAME cloaking, and bounce flows, increasingly supplemented by fingerprinting when cookies are constrained. Today’s practical reality is a patchwork: strong privacy regimes (GDPR/CCPA/CPRA and state laws) demand consent and transparency, while browsers have curtailed third-party tracking via blocking and partitioning, pushing developers toward first-party data, server-side measurement, and partitioned approaches like CHIPS. For developers, the takeaway is to keep cookies small and short-lived, treat them as untrusted input, and apply defense-in-depth against CSRF/XSS/session hijacking with `SameSite`, CSRF tokens, and hardened session cookies. Key references: [RFC 6265](https://datatracker.ietf.org/doc/html/rfc6265), [CHIPS (Partitioned cookies)](https://developer.chrome.com/docs/privacy-sandbox/chips/).
 
